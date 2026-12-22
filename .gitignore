@@ -11,8 +11,8 @@ Thumbs.db
 __pycache__/
 *.pyc
 node_modules/
-/kolejtuah.site/includes/config.php
-/kolejtuah.site/uploads/**
-!/kolejtuah.site/uploads/**/
-!/kolejtuah.site/uploads/**/.gitkeep
-!/kolejtuah.site/uploads/**/.htaccess
+/website/includes/config.php
+/website/uploads/**
+!/website/uploads/**/
+!/website/uploads/**/.gitkeep
+!/website/uploads/**/.htaccess

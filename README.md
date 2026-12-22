@@ -27,7 +27,7 @@ A public website for a residential college council, covering programmes, news, a
 ## Project structure
 
 ```
-kolejtuah.site/
+website/
   admin/      admin panel
   assets/     CSS, JavaScript and images
   database/   schema and demo content
@@ -45,7 +45,7 @@ git clone <repository-url> C:\xampp\htdocs\zz_kolejtuah
 
 1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 2. Run `zz_setup.bat`. It creates the `zz_kolejtuah` database, demo content and an admin account.
-3. Open <http://localhost/zz_kolejtuah/kolejtuah.site/>. The admin login is at `/admin/login.php`.
+3. Open <http://localhost/zz_kolejtuah/website/>. The admin login is at `/admin/login.php`.
 
 ## Demo accounts
 
